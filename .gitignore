@@ -1,0 +1,49 @@
+# Build
+backend/target/
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+*.class
+*.jar
+*.war
+
+# Local secrets — real application.yml stays local only
+backend/src/main/resources/application.yml
+backend/target/application.yml
+backend/target/local-app.yml
+**/local-app.yml
+.env
+.env.*
+
+# Runtime storage / exports
+storage/
+*.tmp
+
+# Large generated data (regenerate as needed)
+sepsis_mimic3_export.zip
+coverage_live.csv
+research_variable_coverage_*.csv
+analysis/window_features.json
+analysis/sofa_trajectory_features.json
+analysis/**/*.csv
+analysis/_latest_traj*.json
+analysis/_latest_traj_raw.txt
+analysis/__pycache__/
+!analysis/figures/**
+
+# Potentially identifiable / restricted research extracts
+analysis/deidentified_*.json
+analysis/clinical_review_key_restricted.csv
+analysis/clinical_review_blinded_template.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Logs / local err
+*.log
+*.err
+backend/target/*.log

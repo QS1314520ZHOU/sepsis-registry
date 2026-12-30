@@ -1,0 +1,9 @@
+﻿Cohort: 2830 adults; T0 available: 2843; trajectory clustering n: 1223
+Features: HR_0_6h_mean, RR_0_6h_mean, MAP_0_6h_mean, SpO2_0_6h_mean, HR_6_24h_mean, RR_6_24h_mean, MAP_6_24h_mean, SpO2_6_24h_mean, HR_24_48h_mean, RR_24_48h_mean, MAP_24_48h_mean, SpO2_24_48h_mean, HR_48_72h_mean, RR_48_72h_mean, MAP_48_72h_mean, SpO2_48_72h_mean
+Eligibility: at least 10 of 16 observed window-variable means, observations in >=3 of 4 windows. Missing values median-imputed; 1/99% winsorization; z-score scaling. K-means++ 5 starts per k, seed range 11-15.
+k=2 inertia=16215.36 sizes=[443, 780] min_cluster_pct=36.2%
+k=3 inertia=14599.52 sizes=[444, 338, 441] min_cluster_pct=27.6%
+k=4 inertia=13738.57 sizes=[409, 414, 179, 221] min_cluster_pct=14.6%
+k=5 inertia=12984.43 sizes=[359, 277, 140, 198, 249] min_cluster_pct=11.4%
+k=6 inertia=12404.28 sizes=[303, 123, 262, 120, 235, 180] min_cluster_pct=9.8%
+Exports K=2 and K=3 sensitivity assignments; neither is clinically validated. This is flattened four-window K-means, not DTW.

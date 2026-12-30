@@ -1,0 +1,227 @@
+{
+  "generated_at": "2026-11-26T23:02:58+08:00",
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26340-SP0",
+  "seed_policy": {
+    "main_kmeans": "11-15",
+    "seed_stability": "101-110",
+    "subsampling": "800-819",
+    "silhouette_sample": 2026
+  },
+  "data_source": {
+    "host": "192.168.10.183",
+    "port": 32121,
+    "authentication_databases": {
+      "SmartCare": "SmartCare",
+      "DataCenter": "DataCenter",
+      "icu_sepsis_dgx": "SmartCare"
+    },
+    "databases": [
+      "SmartCare",
+      "DataCenter",
+      "icu_sepsis_dgx"
+    ]
+  },
+  "files": {
+    "build_windows.js": {
+      "bytes": 3962,
+      "sha256": "07ffc37d5c084556bf1bd8ebf35f5dc578ead35b257ff1624895afd0edd444da"
+    },
+    "build_sofa.js": {
+      "bytes": 1554,
+      "sha256": "583b476d91b19df69e858e3412d2cf87d20f604a3b572dd37971b2a4eeaa7469"
+    },
+    "outcome_link.js": {
+      "bytes": 1017,
+      "sha256": "a9ad36d2799972da9a5c67c2dc7fb8f7ed9d6f32002301483846dc8a927a5ae2"
+    },
+    "demographic_link.js": {
+      "bytes": 990,
+      "sha256": "1c0e81cbfe771eed28d87650c3616ddc9bb79b8d24680cef24e2f87c5642f15d"
+    },
+    "mongosh_runner.js": {
+      "bytes": 814,
+      "sha256": "24bb2f456528a0ad70bee66d66296933cfd9e713503bbac0e7bbf08b2b4cc0d7"
+    },
+    "run_cluster.py": {
+      "bytes": 4219,
+      "sha256": "3227a397b47e5d13232e7854d31c6b86e5a2272372f4a44e19fc6e874b8693a5"
+    },
+    "validate_and_adjust.py": {
+      "bytes": 5435,
+      "sha256": "5dfe55cbe11d117da0495a95c8e2ee1bee30661cd168644f5607b85815339fb5"
+    },
+    "finalize_reports.py": {
+      "bytes": 2826,
+      "sha256": "508b4e52a03838dc1715d290be84fa4aa469da8171dd8c276587a9f58c2c1f97"
+    },
+    "k_selection.py": {
+      "bytes": 2773,
+      "sha256": "81618b81f08bd7e0eae21f16a816ea832c7a6d3ee8f3bfd941ef172570a098ce"
+    },
+    "resampling_stability.py": {
+      "bytes": 3092,
+      "sha256": "b6f706399aa974eb0d404482a5a20fa8ab3105af838fc4331550d304c2c7f2fe"
+    },
+    "analyze_k2.py": {
+      "bytes": 2773,
+      "sha256": "1bcd505e281d55e737bcd2e7c01d311c80120b6aef6b8166c3d4cdf7653b3d85"
+    },
+    "summarize_sofa.py": {
+      "bytes": 1196,
+      "sha256": "b17fc09f8da597478f1df3770167f44015c8325df49e87034790192db3856f1e"
+    },
+    "baseline_0_24_cluster.py": {
+      "bytes": 3561,
+      "sha256": "cc3a1d2144c63b1216fe3b807a3fa3efec57f11894d0918c8142e41b0a05c1a4"
+    },
+    "temporal_validation.py": {
+      "bytes": 4065,
+      "sha256": "dff761a166eef40efa02964693e859062678e79aff5accee4b1aa38152023367"
+    },
+    "prepare_clinical_review_sample.py": {
+      "bytes": 2043,
+      "sha256": "80efab9a5cc73a4d4b283cbadeda439ba7c0bb9713b987c6a6606432a697625f"
+    },
+    "run_all.ps1": {
+      "bytes": 2254,
+      "sha256": "7a80ee9811886ebfcb745d58636e6e1409560cfcc5e18c57cc6ff7510975bd8f"
+    },
+    "window_features.json": {
+      "bytes": 16667256,
+      "sha256": "d13b696b8da4fa80b1f7eab868de4bde67cbfc0543d3cc99d5d855aae476bf93"
+    },
+    "sofa_trajectory_features.json": {
+      "bytes": 3077204,
+      "sha256": "a52104bc78013b5159e50d2f7f70f232ca55554f92f09877664b4308b8a71b5c"
+    },
+    "deidentified_outcomes.json": {
+      "bytes": 387138,
+      "sha256": "36ac394bb46809628f434565c1eb18575eac8a7307d93c8853d1314217aa8c33"
+    },
+    "deidentified_demographics.json": {
+      "bytes": 321146,
+      "sha256": "3ca4d389fe7689543a4c431a03d26c0132c7c0113479fde6af7d0b9848095a57"
+    },
+    "t0_window_coverage.csv": {
+      "bytes": 1852,
+      "sha256": "373ee7a2e19473a2afccbb7a26c6c371c7d7f04d85f3d4d7f9d6fcec0a4a564e"
+    },
+    "t0_window_coverage_stratified.csv": {
+      "bytes": 17997,
+      "sha256": "0f2a6c5567c76e45661d8439bac5a64e5cd24c1abcf35bba66f855edae8b65f3"
+    },
+    "t0_trajectory_clusters_exploratory.csv": {
+      "bytes": 157082,
+      "sha256": "49dc7b448e131be2ced6cf8f16e697755cd146354f43f90148b9f3a759db0a1b"
+    },
+    "cluster_outcome_association.csv": {
+      "bytes": 164,
+      "sha256": "fd36f45e8139fbad223304bb048ac09e9c1eb0ff120ded26e4a621bfead34774"
+    },
+    "k2_outcome_association.csv": {
+      "bytes": 139,
+      "sha256": "b927c2566fa518ecb0bd94476e52279d62a8fae06aff7787521ceaaf6576343e"
+    },
+    "adjusted_mortality_logistic.csv": {
+      "bytes": 347,
+      "sha256": "3b001e9c04da16daec43cced63b725dee50de51b48c7b0bee2c32403a76cfcd0"
+    },
+    "k2_adjusted_mortality_logistic.csv": {
+      "bytes": 284,
+      "sha256": "63120e187931f3c163be19ae609c477240df592f6ce16ff2335985426cd3e025"
+    },
+    "cluster_stability.csv": {
+      "bytes": 152,
+      "sha256": "8fbb3de956a11cd4a4f8a918ed94866cf78e9be6f11a773ac4ce0b676a834cc1"
+    },
+    "cluster_resampling_stability.csv": {
+      "bytes": 150,
+      "sha256": "20c0a0f078451f5f40f6b9f0ab51fff709b1457c25347b9b0af4fb0614443fe1"
+    },
+    "k_selection_metrics.csv": {
+      "bytes": 318,
+      "sha256": "914a6c298a0ac0582a9152e483457159022b6330e0fe8893b418df26b7211596"
+    },
+    "baseline_0_24h_clusters.csv": {
+      "bytes": 56229,
+      "sha256": "b2be0683676c5edf74610d4993412838dee58ed02ecb1be1f4267b2a77c2bd9b"
+    },
+    "baseline_0_24h_k_selection.csv": {
+      "bytes": 303,
+      "sha256": "76cf270eb54f36eb0eccd9f04df63ad35a699c0109669d79f9b21fbb755ddca6"
+    },
+    "baseline_0_24h_k2_outcomes.csv": {
+      "bytes": 89,
+      "sha256": "a5bce32403bff370c0ac48d1d298c6baeb68031f5f2dd6c1a198930ba17b8b01"
+    },
+    "baseline_0_24h_k3_outcomes.csv": {
+      "bytes": 103,
+      "sha256": "b0fde0cb7eed19d0e08da39b73112dcfc24dfc0bce15a9fac193fdda3e8c1433"
+    },
+    "sofa_t0_window_coverage.csv": {
+      "bytes": 815,
+      "sha256": "45a6017ce9365994d0760e34e4e1958de7bc447832a8ab69cce62d0b92070ab0"
+    },
+    "sofa_trajectory_eligibility.csv": {
+      "bytes": 205,
+      "sha256": "8c9b3af51ef3ffef7948c592ac806dcc7ada33110dbc65819c5821be453b1c85"
+    },
+    "temporal_validation.csv": {
+      "bytes": 474,
+      "sha256": "3adc5cde94adde8bd0bd5f316b35aa356bfc766bc0c8b715c80e630b07cbd89d"
+    },
+    "cluster_profiles_zscore.csv": {
+      "bytes": 575,
+      "sha256": "dd1ef8b08be6f4c0fcc90a4bc76762bddcdd759a617323e65c400678e9c294c6"
+    },
+    "clustering_metrics.txt": {
+      "bytes": 1033,
+      "sha256": "921dc76516340ab43ce0b0b13ac7582078ec0fa951f7b69ae35f6f4324b11653"
+    },
+    "analysis_summary.md": {
+      "bytes": 6585,
+      "sha256": "e98f6e7cce00ed5f8363862cdc081fd9cecdbc3fd1c5d97a5334ed05b4302949"
+    },
+    "data_provenance_audit.md": {
+      "bytes": 2512,
+      "sha256": "357cec7602dcb52f07f35d91c0660e2d50a4c1cf4a62153e2df9fe340938a807"
+    },
+    "paper_grade_research_plan.md": {
+      "bytes": 12915,
+      "sha256": "06d49c9f923c5d8c49fea74031132cf50d40bb6f9df14630cbb5340f9d8797e1"
+    },
+    "clinical_deployment_plan.md": {
+      "bytes": 23015,
+      "sha256": "8c44d7ff7cda450422fd70cda94e65704ece5549beb6c05ec410f3665b247dcd"
+    },
+    "variable_dictionary.csv": {
+      "bytes": 2283,
+      "sha256": "1a9c28c01687784033ec962f415842e8af288a98be9a4e1edae1849dcd549bd0"
+    },
+    "clinical_review_blinded_template.csv": {
+      "bytes": 1443,
+      "sha256": "2049bc3fc6ab4108c5c675b6ad69374ba1752b281b8a0426611772361bc7cd44"
+    },
+    "clinical_review_key_restricted.csv": {
+      "bytes": 1104,
+      "sha256": "d3ffae037c6e51df268e68b942484c09e54c9dcc7956460eca81c5c81a1695a3"
+    },
+    "clinical_review_sample_design.json": {
+      "bytes": 376,
+      "sha256": "2d66c5d21d5604319a1c21ce9bf67c2e90de6e21be53c84f79889fb097a61feb"
+    },
+    "clinical_translation_readiness.csv": {
+      "bytes": 4028,
+      "sha256": "0964380fd075db9e0af6f13a0f718aae038522de283cec5f44cd5300837712c9"
+    },
+    "clinical_treatment_evidence_card_template.md": {
+      "bytes": 3249,
+      "sha256": "e50f7a8d42ad42c27ddcd71e8892303d42608697fc5f0859ff33e9b1a499d62d"
+    },
+    "clinical_impact_trial_protocol_template.md": {
+      "bytes": 3667,
+      "sha256": "a2789e7bd96f15f38d3457a285320799b4d26a5b50a46679cbd3526a8bbc6b8f"
+    }
+  }
+}

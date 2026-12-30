@@ -1,0 +1,13 @@
+{
+  "n": 100,
+  "adult_only": true,
+  "sampling": "25 per cohort_source x known hospital outcome stratum; outcome and source labels excluded from blinded template",
+  "seed": 20261126,
+  "strata_counts": {
+    "diagnosis_label_death": 25,
+    "diagnosis_label_non_death": 25,
+    "icd_non_death": 25,
+    "icd_death": 25
+  },
+  "keep_mapping_file_separate": true
+}

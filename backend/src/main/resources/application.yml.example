@@ -1,0 +1,36 @@
+# Copy to application.yml and fill in real values (application.yml is gitignored)
+server:
+  port: 8081
+  error:
+    include-message: always
+    include-binding-errors: always
+
+mongodb:
+  smartcare:
+    host: YOUR_SMARTCARE_HOST
+    port: 27017
+    database: SmartCare
+    username: ""
+    password: ""
+    authentication-database: admin
+  datacenter:
+    host: YOUR_DATACENTER_HOST
+    port: 27017
+    database: DataCenter
+    username: ""
+    password: ""
+    authentication-database: admin
+  registry:
+    host: YOUR_REGISTRY_HOST
+    port: 27017
+    database: icu_sepsis_dgx
+    username: ""
+    password: ""
+    authentication-database: admin
+
+logging:
+  level:
+    org.icu.registry: INFO
+
+export:
+  storage-dir: ./storage/exports
